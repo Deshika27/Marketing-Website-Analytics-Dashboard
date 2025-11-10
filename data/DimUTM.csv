@@ -1,0 +1,25 @@
+utm_id,source,medium,campaign
+1,google,organic,not set
+2,google,cpc,brand_campaign
+3,google,cpc,services_campaign
+4,google,cpc,artist_campaign
+5,facebook,social,summer_campaign
+6,facebook,social,fall_campaign
+7,facebook,social,(not set)
+8,instagram,social,instagram_bio
+9,instagram,social,story_campaign
+10,instagram,social,instagram_bio2
+11,linkedin,social,linkedin_bio
+12,linkedin,social,b2b_campaign
+13,twitter,social,twitter_promo0
+14,twitter,social,twitter_promo
+15,pinterest,social,pin_campaign
+16,youtube,social,video_campaign
+17,reddit,social,reddit_promo
+18,direct,none,not set
+19,email,email,newsletter
+20,email,email,newsletter_jan
+21,email,email,newsletter_feb
+22,email,email,promotional
+23,bing,organic,bing_promo
+24,referral,referral,referral

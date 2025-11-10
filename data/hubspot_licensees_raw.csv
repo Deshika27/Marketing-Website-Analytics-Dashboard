@@ -1,0 +1,30 @@
+licensee_id,organization_name,license_type,status,contract_start_date,contract_end_date,monthly_fee,seats,industry,country,engagement_score,last_login_date,total_logins
+1,Organization 1,Standard,active,2023-04-22,2024-04-16,499,19,Museum,Japan,75,2025-11-02,307
+2,Organization 2,Standard,churned,2023-05-16,2026-04-30,499,18,Corporate,Spain,9,,12
+3,Organization 3,Premium,active,2023-06-25,2026-06-09,2499,33,Corporate,United States,73,2025-11-06,429
+4,Organization 4,Standard,churned,2023-07-01,2026-06-15,499,17,Educational,Canada,37,,19
+5,Organization 5,Enterprise,active,2023-07-11,2026-06-25,7499,28,Agency,United Kingdom,69,2025-11-02,668
+6,Organization 6,Premium,active,2023-10-08,2026-09-22,1499,47,Educational,Spain,64,2025-11-04,881
+7,Organization 7,Enterprise,active,2023-11-30,2026-11-14,7499,44,Museum,United States,66,2025-11-03,897
+8,Organization 8,Enterprise,churned,2024-02-22,2026-02-11,4999,3,Educational,France,15,,90
+9,Organization 9,Premium,active,2024-06-02,2026-05-23,1499,42,Gallery,Italy,78,2025-11-07,717
+10,Organization 10,Premium,active,2024-10-11,2026-10-01,2499,38,Corporate,Australia,76,2025-11-08,402
+11,Organization 11,Premium,active,2024-10-21,2027-10-06,2499,10,Educational,Italy,87,2025-11-04,70
+12,Organization 12,Enterprise,active,2024-12-07,2026-11-27,9999,19,Corporate,Germany,83,2025-11-01,447
+13,Organization 13,Standard,active,2025-02-18,2028-02-03,699,46,Private Collector,Netherlands,78,2025-11-07,726
+14,Organization 14,Enterprise,active,2025-03-11,2028-02-24,4999,10,Agency,Italy,68,2025-11-06,350
+15,Organization 15,Standard,active,2025-03-15,2026-03-10,499,13,Gallery,Japan,95,2025-11-04,395
+16,Organization 16,Standard,inactive,2025-04-05,2027-03-26,899,3,Private Collector,Canada,1,,9
+17,Organization 17,Premium,active,2025-05-12,2028-04-26,2499,47,Gallery,Germany,73,2025-11-05,167
+18,Organization 18,Standard,active,2025-05-14,2026-05-09,499,21,Private Collector,France,63,2025-11-07,559
+19,Organization 19,Premium,inactive,2025-05-15,2028-04-29,2499,41,Educational,United States,34,,99
+20,Organization 20,Enterprise,active,2025-05-21,2026-05-16,4999,9,Agency,United Kingdom,89,2025-11-05,279
+21,Organization 21,Enterprise,active,2025-05-31,2026-05-26,4999,46,Private Collector,Netherlands,72,2025-11-03,960
+22,Organization 22,Standard,active,2025-06-07,2026-06-02,899,43,Educational,United Kingdom,74,2025-11-06,644
+23,Organization 23,Premium,active,2025-06-09,2028-05-24,2499,28,Art Fair,France,100,2025-11-07,514
+24,Organization 24,Enterprise,active,2025-07-01,2026-06-26,9999,8,Gallery,Canada,81,2025-11-02,54
+25,Organization 25,Standard,active,2025-07-22,2026-07-17,699,25,Agency,United States,75,2025-11-02,770
+26,Organization 26,Premium,active,2025-08-22,2028-08-06,2499,36,Educational,Germany,100,2025-11-04,513
+27,Organization 27,Enterprise,active,2025-09-05,2028-08-20,9999,21,Corporate,France,85,2025-11-04,531
+28,Organization 28,Enterprise,active,2025-10-03,2028-09-17,4999,14,Private Collector,United Kingdom,84,2025-11-08,587
+29,Organization 29,Enterprise,active,2025-10-15,2026-10-10,9999,35,Art Fair,Netherlands,84,2025-11-04,747

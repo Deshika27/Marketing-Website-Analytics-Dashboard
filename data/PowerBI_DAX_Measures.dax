@@ -1,0 +1,730 @@
+// ============================================================================
+// SEMINAL ARTIST GROUP - POWER BI DAX MEASURES
+// Star Schema Data Model
+// Generated: November 8, 2025
+// ============================================================================
+
+// ============================================================================
+// TABLE OF CONTENTS
+// ============================================================================
+// 1. TRAFFIC METRICS
+// 2. CONVERSION METRICS
+// 3. SUBSCRIBER METRICS
+// 4. REVENUE METRICS
+// 5. SOCIAL MEDIA METRICS
+// 6. EMAIL CAMPAIGN METRICS
+// 7. PAGE PERFORMANCE METRICS
+// 8. TIME INTELLIGENCE METRICS
+// 9. ATTRIBUTION METRICS
+// 10. KPI CALCULATIONS
+// ============================================================================
+
+
+// ============================================================================
+// 1. TRAFFIC METRICS
+// ============================================================================
+
+// Basic Traffic Measures
+Total Sessions = 
+DISTINCTCOUNT(FactGa4_raw_events[session_id])
+
+Total Users = 
+DISTINCTCOUNT(FactGa4_raw_events[user_pseudo_id])
+
+Total Pageviews = 
+CALCULATE(
+    COUNTROWS(FactGa4_raw_events),
+    FactGa4_raw_events[event_name] = "page_view"
+)
+
+New Users = 
+CALCULATE(
+    DISTINCTCOUNT(FactGa4_raw_events[user_pseudo_id]),
+    FactGa4_raw_events[event_name] = "session_start"
+)
+
+// Bounce Rate Calculation
+Bounced Sessions = 
+CALCULATE(
+    DISTINCTCOUNT(FactGa4_raw_events[session_id]),
+    FILTER(
+        SUMMARIZE(
+            FactGa4_raw_events,
+            FactGa4_raw_events[session_id],
+            "EventCount", COUNTROWS(FactGa4_raw_events)
+        ),
+        [EventCount] = 1
+    )
+)
+
+Bounce Rate = 
+DIVIDE([Bounced Sessions], [Total Sessions], 0)
+
+Bounce Rate % = 
+FORMAT([Bounce Rate], "0.0%")
+
+// Engagement Metrics
+Average Session Duration = 
+VAR TotalEngagement = 
+    CALCULATE(
+        SUM(FactGa4_raw_events[engagement_time_msec]),
+        FactGa4_raw_events[event_name] = "user_engagement"
+    )
+RETURN
+    DIVIDE(TotalEngagement / 1000, [Total Sessions], 0)
+
+Pages Per Session = 
+DIVIDE([Total Pageviews], [Total Sessions], 0)
+
+Engaged Sessions = 
+CALCULATE(
+    DISTINCTCOUNT(FactGa4_raw_events[session_id]),
+    FactGa4_raw_events[event_name] = "user_engagement"
+)
+
+Engagement Rate = 
+DIVIDE([Engaged Sessions], [Total Sessions], 0)
+
+Engagement Rate % = 
+FORMAT([Engagement Rate], "0.0%")
+
+
+// ============================================================================
+// 2. CONVERSION METRICS
+// ============================================================================
+
+// Form Submissions
+Total Conversions = 
+COUNTROWS(FactHubspot_form_submissions_raw)
+
+Newsletter Signups = 
+CALCULATE(
+    [Total Conversions],
+    FactHubspot_form_submissions_raw[form_type] = "newsletter"
+)
+
+Contact Form Submissions = 
+CALCULATE(
+    [Total Conversions],
+    FactHubspot_form_submissions_raw[form_type] = "contact"
+)
+
+Demo Requests = 
+CALCULATE(
+    [Total Conversions],
+    FactHubspot_form_submissions_raw[form_type] = "demo"
+)
+
+Brief Submissions = 
+CALCULATE(
+    [Total Conversions],
+    FactHubspot_form_submissions_raw[form_type] = "brief"
+)
+
+Licensing Inquiries = 
+CALCULATE(
+    [Total Conversions],
+    FactHubspot_form_submissions_raw[form_type] = "licensing"
+)
+
+Event Registrations = 
+CALCULATE(
+    [Total Conversions],
+    FactHubspot_form_submissions_raw[form_type] = "event"
+)
+
+// Conversion Rates
+Overall Conversion Rate = 
+DIVIDE([Total Conversions], [Total Sessions], 0)
+
+Overall Conversion Rate % = 
+FORMAT([Overall Conversion Rate], "0.00%")
+
+Newsletter Conversion Rate = 
+DIVIDE([Newsletter Signups], [Total Sessions], 0)
+
+Newsletter Conversion Rate % = 
+FORMAT([Newsletter Conversion Rate], "0.00%")
+
+// Direct Contacts (Calendly)
+Total Bookings = 
+COUNTROWS(FactCalendly_bookings_raw)
+
+Completed Meetings = 
+CALCULATE(
+    [Total Bookings],
+    FactCalendly_bookings_raw[status] = "completed"
+)
+
+Scheduled Meetings = 
+CALCULATE(
+    [Total Bookings],
+    FactCalendly_bookings_raw[status] = "scheduled"
+)
+
+Cancelled Meetings = 
+CALCULATE(
+    [Total Bookings],
+    FactCalendly_bookings_raw[status] = "cancelled"
+)
+
+Meeting Completion Rate = 
+DIVIDE([Completed Meetings], [Total Bookings], 0)
+
+Meeting Completion Rate % = 
+FORMAT([Meeting Completion Rate], "0.0%")
+
+
+// ============================================================================
+// 3. SUBSCRIBER METRICS
+// ============================================================================
+
+// Newsletter Subscribers
+Total Subscribers = 
+COUNTROWS(FactHubspot_contacts_raw)
+
+Active Subscribers = 
+CALCULATE(
+    [Total Subscribers],
+    FactHubspot_contacts_raw[subscription_status] = "active"
+)
+
+Unsubscribed = 
+CALCULATE(
+    [Total Subscribers],
+    FactHubspot_contacts_raw[subscription_status] = "unsubscribed"
+)
+
+New Subscribers = 
+CALCULATE(
+    [Total Subscribers],
+    FactHubspot_contacts_raw[subscribed_date] IN VALUES(DimDate[Date])
+)
+
+Unsubscribers This Period = 
+CALCULATE(
+    [Total Subscribers],
+    FactHubspot_contacts_raw[unsubscribed_date] IN VALUES(DimDate[Date])
+)
+
+Net Subscriber Growth = 
+[New Subscribers] - [Unsubscribers This Period]
+
+// Subscriber Engagement
+Average Engagement Score = 
+CALCULATE(
+    AVERAGE(FactHubspot_contacts_raw[engagement_score]),
+    FactHubspot_contacts_raw[subscription_status] = "active"
+)
+
+Total Email Opens = 
+SUM(FactHubspot_contacts_raw[total_opens])
+
+Total Email Clicks = 
+SUM(FactHubspot_contacts_raw[total_clicks])
+
+
+// ============================================================================
+// 4. REVENUE METRICS (Licensees)
+// ============================================================================
+
+// Licensee Counts
+Total Licensees = 
+COUNTROWS(FactHubspot_licensees_raw)
+
+Active Licensees = 
+CALCULATE(
+    [Total Licensees],
+    FactHubspot_licensees_raw[status] = "active"
+)
+
+Trial Licensees = 
+CALCULATE(
+    [Total Licensees],
+    FactHubspot_licensees_raw[status] = "trial"
+)
+
+Churned Licensees = 
+CALCULATE(
+    [Total Licensees],
+    FactHubspot_licensees_raw[status] = "churned"
+)
+
+// Revenue Metrics
+MRR = 
+CALCULATE(
+    SUM(FactHubspot_licensees_raw[monthly_fee]),
+    FactHubspot_licensees_raw[status] = "active"
+)
+
+MRR Formatted = 
+"$" & FORMAT([MRR], "#,##0")
+
+ARR = 
+[MRR] * 12
+
+ARR Formatted = 
+"$" & FORMAT([ARR], "#,##0")
+
+ARPU = 
+DIVIDE([MRR], [Active Licensees], 0)
+
+ARPU Formatted = 
+"$" & FORMAT([ARPU], "#,##0")
+
+// Churn Metrics
+Churn Rate = 
+DIVIDE(
+    [Churned Licensees],
+    [Churned Licensees] + [Active Licensees],
+    0
+)
+
+Churn Rate % = 
+FORMAT([Churn Rate], "0.0%")
+
+// License Type Breakdown
+Standard Licenses = 
+CALCULATE(
+    [Active Licensees],
+    FactHubspot_licensees_raw[license_type] = "Standard"
+)
+
+Premium Licenses = 
+CALCULATE(
+    [Active Licensees],
+    FactHubspot_licensees_raw[license_type] = "Premium"
+)
+
+Enterprise Licenses = 
+CALCULATE(
+    [Active Licensees],
+    FactHubspot_licensees_raw[license_type] = "Enterprise"
+)
+
+
+// ============================================================================
+// 5. SOCIAL MEDIA METRICS
+// ============================================================================
+
+// Social Reach & Engagement
+Total Social Reach = 
+SUM(FactSocial_media_posts_raw[reach])
+
+Total Social Impressions = 
+SUM(FactSocial_media_posts_raw[impressions])
+
+Total Social Engagement = 
+SUM(FactSocial_media_posts_raw[engagement])
+
+Total Social Likes = 
+SUM(FactSocial_media_posts_raw[likes])
+
+Total Social Comments = 
+SUM(FactSocial_media_posts_raw[comments])
+
+Total Social Shares = 
+SUM(FactSocial_media_posts_raw[shares])
+
+Total Social Clicks = 
+SUM(FactSocial_media_posts_raw[clicks])
+
+Social Conversions = 
+SUM(FactSocial_media_posts_raw[conversions])
+
+// Social Engagement Rates
+Social Engagement Rate = 
+DIVIDE([Total Social Engagement], [Total Social Reach], 0)
+
+Social Engagement Rate % = 
+FORMAT([Social Engagement Rate], "0.00%")
+
+Social Click Rate = 
+DIVIDE([Total Social Clicks], [Total Social Reach], 0)
+
+Social Click Rate % = 
+FORMAT([Social Click Rate], "0.00%")
+
+Social Conversion Rate = 
+DIVIDE([Social Conversions], [Total Social Clicks], 0)
+
+Social Conversion Rate % = 
+FORMAT([Social Conversion Rate], "0.00%")
+
+// Platform-Specific Metrics
+LinkedIn Reach = 
+CALCULATE([Total Social Reach], FactSocial_media_posts_raw[platform] = "LinkedIn")
+
+Instagram Reach = 
+CALCULATE([Total Social Reach], FactSocial_media_posts_raw[platform] = "Instagram")
+
+Facebook Reach = 
+CALCULATE([Total Social Reach], FactSocial_media_posts_raw[platform] = "Facebook")
+
+X Reach = 
+CALCULATE([Total Social Reach], FactSocial_media_posts_raw[platform] = "X")
+
+
+// ============================================================================
+// 6. EMAIL CAMPAIGN METRICS
+// ============================================================================
+
+// Email Volume
+Total Emails Sent = 
+COUNTROWS(FactEmail_campaigns_raw)
+
+Emails Delivered = 
+CALCULATE(
+    [Total Emails Sent],
+    FactEmail_campaigns_raw[status] = "delivered"
+)
+
+Emails Bounced = 
+CALCULATE(
+    [Total Emails Sent],
+    FactEmail_campaigns_raw[status] = "bounced"
+)
+
+// Email Engagement
+Total Email Opens = 
+SUM(FactEmail_campaigns_raw[opened])
+
+Total Email Clicks = 
+SUM(FactEmail_campaigns_raw[clicked])
+
+Unique Campaigns = 
+DISTINCTCOUNT(FactEmail_campaigns_raw[campaign_name])
+
+// Email Rates
+Email Delivery Rate = 
+DIVIDE([Emails Delivered], [Total Emails Sent], 0)
+
+Email Delivery Rate % = 
+FORMAT([Email Delivery Rate], "0.0%")
+
+Email Open Rate = 
+DIVIDE([Total Email Opens], [Emails Delivered], 0)
+
+Email Open Rate % = 
+FORMAT([Email Open Rate], "0.0%")
+
+Email Click Rate = 
+DIVIDE([Total Email Clicks], [Emails Delivered], 0)
+
+Email Click Rate % = 
+FORMAT([Email Click Rate], "0.00%")
+
+Email Click-to-Open Rate = 
+DIVIDE([Total Email Clicks], [Total Email Opens], 0)
+
+Email CTOR % = 
+FORMAT([Email Click-to-Open Rate], "0.0%")
+
+// Campaign Type Performance
+Newsletter Emails = 
+CALCULATE([Total Emails Sent], FactEmail_campaigns_raw[campaign_type] = "Newsletter")
+
+Promotional Emails = 
+CALCULATE([Total Emails Sent], FactEmail_campaigns_raw[campaign_type] = "Promotional")
+
+
+// ============================================================================
+// 7. PAGE PERFORMANCE METRICS
+// ============================================================================
+
+// Page Views by Page
+Page Views = 
+CALCULATE(
+    COUNTROWS(FactGa4_raw_events),
+    FactGa4_raw_events[event_name] = "page_view"
+)
+
+Unique Page Views = 
+CALCULATE(
+    DISTINCTCOUNT(FactGa4_raw_events[session_id]),
+    FactGa4_raw_events[event_name] = "page_view"
+)
+
+// Page Conversion Rate
+Page Conversion Rate = 
+VAR PageConversions = 
+    CALCULATE(
+        COUNTROWS(FactHubspot_form_submissions_raw),
+        USERELATIONSHIP(DimPage[page_id], FactHubspot_form_submissions_raw[page_id])
+    )
+VAR PageViews = [Page Views]
+RETURN
+    DIVIDE(PageConversions, PageViews, 0)
+
+Page Conversion Rate % = 
+FORMAT([Page Conversion Rate], "0.00%")
+
+// Entrance & Exit Metrics
+Entrances = 
+CALCULATE(
+    DISTINCTCOUNT(FactGa4_raw_events[session_id]),
+    FactGa4_raw_events[event_name] = "session_start"
+)
+
+
+// ============================================================================
+// 8. TIME INTELLIGENCE METRICS
+// ============================================================================
+
+// Previous Period Comparisons
+Sessions Previous Period = 
+CALCULATE(
+    [Total Sessions],
+    DATEADD(DimDate[Date], -7, DAY)
+)
+
+Sessions vs Previous Period = 
+[Total Sessions] - [Sessions Previous Period]
+
+Sessions Change % = 
+DIVIDE([Sessions vs Previous Period], [Sessions Previous Period], 0)
+
+Sessions Change Label = 
+FORMAT([Sessions Change %], "+0.0%;-0.0%")
+
+// Conversions Previous Period
+Conversions Previous Period = 
+CALCULATE(
+    [Total Conversions],
+    DATEADD(DimDate[Date], -7, DAY)
+)
+
+Conversions vs Previous Period = 
+[Total Conversions] - [Conversions Previous Period]
+
+Conversions Change % = 
+DIVIDE([Conversions vs Previous Period], [Conversions Previous Period], 0)
+
+// Bounce Rate Change
+Bounce Rate Previous Period = 
+CALCULATE(
+    [Bounce Rate],
+    DATEADD(DimDate[Date], -7, DAY)
+)
+
+Bounce Rate Change = 
+[Bounce Rate] - [Bounce Rate Previous Period]
+
+// Subscriber Growth Rate
+Subscriber Growth Rate = 
+VAR PreviousActive = 
+    CALCULATE(
+        [Active Subscribers],
+        DATEADD(DimDate[Date], -1, MONTH)
+    )
+RETURN
+    DIVIDE([Net Subscriber Growth], PreviousActive, 0)
+
+Subscriber Growth Rate % = 
+FORMAT([Subscriber Growth Rate], "+0.0%;-0.0%")
+
+// Moving Averages
+7-Day Moving Avg Sessions = 
+AVERAGEX(
+    DATESINPERIOD(DimDate[Date], LASTDATE(DimDate[Date]), -7, DAY),
+    [Total Sessions]
+)
+
+30-Day Moving Avg Sessions = 
+AVERAGEX(
+    DATESINPERIOD(DimDate[Date], LASTDATE(DimDate[Date]), -30, DAY),
+    [Total Sessions]
+)
+
+
+// ============================================================================
+// 9. ATTRIBUTION METRICS (Using DimUTM)
+// ============================================================================
+
+// Traffic Source Analysis
+Sessions by Source = 
+CALCULATE(
+    [Total Sessions],
+    USERELATIONSHIP(FactGa4_raw_events[utm_id], DimUTM[utm_id])
+)
+
+Conversions by Source = 
+CALCULATE(
+    [Total Conversions],
+    USERELATIONSHIP(FactHubspot_form_submissions_raw[utm_id], DimUTM[utm_id])
+)
+
+// Campaign Performance
+Campaign Sessions = 
+CALCULATE(
+    DISTINCTCOUNT(FactGa4_raw_events[session_id]),
+    USERELATIONSHIP(FactGa4_raw_events[utm_id], DimUTM[utm_id])
+)
+
+Campaign Conversions = 
+CALCULATE(
+    COUNTROWS(FactHubspot_form_submissions_raw),
+    USERELATIONSHIP(FactHubspot_form_submissions_raw[utm_id], DimUTM[utm_id])
+)
+
+Campaign Conversion Rate = 
+DIVIDE([Campaign Conversions], [Campaign Sessions], 0)
+
+Campaign Conversion Rate % = 
+FORMAT([Campaign Conversion Rate], "0.00%")
+
+// Email Attribution
+Email Sessions = 
+CALCULATE(
+    [Total Sessions],
+    FILTER(DimUTM, DimUTM[medium] = "email")
+)
+
+Email Engagement = 
+CALCULATE(
+    [Total Email Opens] + [Total Email Clicks],
+    USERELATIONSHIP(FactEmail_campaigns_raw[utm_id], DimUTM[utm_id])
+)
+
+// Organic vs Paid
+Organic Sessions = 
+CALCULATE(
+    [Total Sessions],
+    FILTER(DimUTM, DimUTM[medium] = "organic")
+)
+
+Paid Sessions = 
+CALCULATE(
+    [Total Sessions],
+    FILTER(DimUTM, DimUTM[medium] = "cpc")
+)
+
+Social Sessions = 
+CALCULATE(
+    [Total Sessions],
+    FILTER(DimUTM, DimUTM[medium] = "social")
+)
+
+Direct Sessions = 
+CALCULATE(
+    [Total Sessions],
+    FILTER(DimUTM, DimUTM[medium] = "none")
+)
+
+
+// ============================================================================
+// 10. KPI CALCULATIONS
+// ============================================================================
+
+// Top Level KPIs
+Website Sessions KPI = 
+VAR CurrentSessions = [Total Sessions]
+VAR PreviousSessions = [Sessions Previous Period]
+VAR Change = [Sessions Change %]
+VAR Arrow = IF(Change > 0, "▲", IF(Change < 0, "▼", "—"))
+VAR ChangeText = FORMAT(ABS(Change), "0.0%")
+RETURN
+    FORMAT(CurrentSessions, "#,##0") & " " & Arrow & " " & ChangeText
+
+Bounce Rate KPI = 
+VAR CurrentRate = [Bounce Rate]
+VAR Change = [Bounce Rate Change]
+VAR Arrow = IF(Change < 0, "▲", IF(Change > 0, "▼", "—"))  // Lower is better
+VAR ChangeText = FORMAT(ABS(Change), "0.0%")
+RETURN
+    FORMAT(CurrentRate, "0.0%") & " " & Arrow & " " & ChangeText
+
+Social Reach KPI = 
+VAR CurrentReach = [Total Social Reach]
+VAR PreviousReach = CALCULATE([Total Social Reach], DATEADD(DimDate[Date], -7, DAY))
+VAR Change = DIVIDE(CurrentReach - PreviousReach, PreviousReach, 0)
+VAR Arrow = IF(Change > 0, "▲", IF(Change < 0, "▼", "—"))
+VAR ChangeText = FORMAT(ABS(Change), "0.0%")
+RETURN
+    FORMAT(CurrentReach, "#,##0") & " " & Arrow & " " & ChangeText
+
+// Conversion KPIs
+Newsletter Signups KPI = 
+VAR Current = [Newsletter Signups]
+VAR Previous = CALCULATE([Newsletter Signups], DATEADD(DimDate[Date], -7, DAY))
+VAR Change = DIVIDE(Current - Previous, Previous, 0)
+VAR Arrow = IF(Change > 0, "▲", IF(Change < 0, "▼", "—"))
+RETURN
+    FORMAT(Current, "#,##0") & " " & Arrow & " " & FORMAT(ABS(Change), "0.0%")
+
+Form Submissions KPI = 
+VAR Current = [Total Conversions]
+VAR Previous = [Conversions Previous Period]
+VAR Change = [Conversions Change %]
+VAR Arrow = IF(Change > 0, "▲", IF(Change < 0, "▼", "—"))
+RETURN
+    FORMAT(Current, "#,##0") & " " & Arrow & " " & FORMAT(ABS(Change), "0.0%")
+
+Direct Contacts KPI = 
+VAR Current = [Total Bookings]
+VAR Previous = CALCULATE([Total Bookings], DATEADD(DimDate[Date], -7, DAY))
+VAR Change = DIVIDE(Current - Previous, Previous, 0)
+VAR Arrow = IF(Change > 0, "▲", IF(Change < 0, "▼", "—"))
+RETURN
+    FORMAT(Current, "#,##0") & " " & Arrow & " " & FORMAT(ABS(Change), "0.0%")
+
+// Subscriber KPIs
+Active Subscribers KPI = 
+VAR Current = [Active Subscribers]
+VAR Growth = [Subscriber Growth Rate %]
+RETURN
+    FORMAT(Current, "#,##0") & " (" & Growth & ")"
+
+Active Licensees KPI = 
+VAR Current = [Active Licensees]
+VAR Previous = CALCULATE([Active Licensees], DATEADD(DimDate[Date], -30, DAY))
+VAR Change = DIVIDE(Current - Previous, Previous, 0)
+RETURN
+    FORMAT(Current, "#,##0") & " (" & FORMAT(Change, "+0.0%;-0.0%") & ")"
+
+
+// ============================================================================
+// HELPER MEASURES
+// ============================================================================
+
+// Selected Date Range
+Date Range Start = 
+MIN(DimDate[Date])
+
+Date Range End = 
+MAX(DimDate[Date])
+
+Days in Period = 
+COUNTROWS(DimDate)
+
+// Top Traffic Source
+Top Traffic Source = 
+FIRSTNONBLANK(
+    TOPN(
+        1,
+        VALUES(DimUTM[source]),
+        [Total Sessions],
+        DESC
+    ),
+    1
+)
+
+// Best Performing Page
+Top Page = 
+FIRSTNONBLANK(
+    TOPN(
+        1,
+        VALUES(DimPage[page_title]),
+        [Page Views],
+        DESC
+    ),
+    1
+)
+
+
+// ============================================================================
+// END OF DAX MEASURES FILE
+// ============================================================================
+// Total Measures: 100+
+// Use these measures in your Power BI visuals for the star schema dashboard
+// ============================================================================

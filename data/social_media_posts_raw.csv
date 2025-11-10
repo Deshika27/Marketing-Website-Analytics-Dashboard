@@ -1,0 +1,256 @@
+post_id,post_timestamp,post_date,post_datetime,platform,post_type,post_title,post_url,reach,impressions,engagement,likes,comments,shares,clicks,conversions,video_views,video_completion_rate
+1,1754036100000,2025-08-01,2025-08-01 08:15:00,X,Thread,Interview Series - Thread,https://x.com/seminal/post/1,3101,4308,277,202,29,15,99,8,0,0
+2,1754026260000,2025-08-01,2025-08-01 05:31:00,Facebook,Event,Event Announcement - Event,https://facebook.com/seminal/post/2,4909,9281,395,261,44,45,150,10,0,0
+3,1754100420000,2025-08-02,2025-08-02 02:07:00,Instagram,Single Image,Artist Profile - Single Image,https://instagram.com/seminal/post/3,7192,9958,1168,873,62,87,354,22,0,0
+4,1754242620000,2025-08-03,2025-08-03 17:37:00,Facebook,Link,Event Announcement - Link,https://facebook.com/seminal/post/4,3725,7358,316,193,30,18,89,3,0,0
+5,1754225460000,2025-08-03,2025-08-03 12:51:00,X,Thread,Interview Series - Thread,https://x.com/seminal/post/5,3416,6604,381,272,57,26,145,12,0,0
+6,1754307660000,2025-08-04,2025-08-04 11:41:00,X,Poll,Industry News - Poll,https://x.com/seminal/post/6,4576,7503,447,273,23,57,175,12,0,0
+7,1754306940000,2025-08-04,2025-08-04 11:29:00,LinkedIn,Image,Art Market Trends - Image,https://linkedin.com/seminal/post/7,5923,10426,557,423,81,63,172,6,0,0
+8,1754381520000,2025-08-05,2025-08-05 08:12:00,LinkedIn,Article,Community Highlight - Article,https://linkedin.com/seminal/post/8,7215,11979,665,494,48,70,254,11,0,0
+9,1754418900000,2025-08-05,2025-08-05 18:35:00,Instagram,Story,Artist Profile - Story,https://instagram.com/seminal/post/9,10576,14173,1515,1167,79,197,448,22,0,0
+10,1754384160000,2025-08-05,2025-08-05 08:56:00,X,Single Post,Artist Spotlight - Single Post,https://x.com/seminal/post/10,4383,7842,425,290,32,42,163,5,0,0
+11,1754469840000,2025-08-06,2025-08-06 08:44:00,Instagram,Story,Exhibition Preview - Story,https://instagram.com/seminal/post/11,9331,15783,1572,1083,81,212,606,30,0,0
+12,1754481960000,2025-08-06,2025-08-06 12:06:00,Instagram,Carousel,Industry News - Carousel,https://instagram.com/seminal/post/12,11432,15301,1975,1195,202,106,774,23,0,0
+13,1754502720000,2025-08-06,2025-08-06 17:52:00,Instagram,Carousel,Collection Showcase - Carousel,https://instagram.com/seminal/post/13,6705,12444,866,685,57,59,233,11,0,0
+14,1754573400000,2025-08-07,2025-08-07 13:30:00,Instagram,Single Image,Art Market Trends - Single Image,https://instagram.com/seminal/post/14,6187,9843,1032,743,81,116,349,27,0,0
+15,1754558400000,2025-08-07,2025-08-07 09:20:00,LinkedIn,Article,Event Announcement - Article,https://linkedin.com/seminal/post/15,5770,11118,475,325,43,51,153,12,0,0
+16,1754576760000,2025-08-07,2025-08-07 14:26:00,LinkedIn,Link,Artist Spotlight - Link,https://linkedin.com/seminal/post/16,5861,9729,542,341,73,77,176,6,0,0
+17,1754581680000,2025-08-07,2025-08-07 15:48:00,X,Thread,Behind the Scenes - Thread,https://x.com/seminal/post/17,3652,5687,372,236,50,37,141,9,0,0
+18,1754666220000,2025-08-08,2025-08-08 15:17:00,X,Single Post,Artist Profile - Single Post,https://x.com/seminal/post/18,2576,4704,249,161,27,31,93,8,0,0
+19,1754664960000,2025-08-08,2025-08-08 14:56:00,Instagram,Reel,Artist Profile - Reel,https://instagram.com/seminal/post/19,8883,15830,1194,827,164,136,371,23,7662,0.37134270616313003
+20,1754664180000,2025-08-08,2025-08-08 14:43:00,LinkedIn,Editorial,Art Tips - Editorial,https://linkedin.com/seminal/post/20,6986,13364,573,423,78,49,154,13,0,0
+21,1754747280000,2025-08-09,2025-08-09 13:48:00,Facebook,Photo,Event Announcement - Photo,https://facebook.com/seminal/post/21,4170,7447,312,227,34,40,102,7,0,0
+22,1754729640000,2025-08-09,2025-08-09 08:54:00,X,Thread,Collection Showcase - Thread,https://x.com/seminal/post/22,2179,3538,242,170,32,15,75,4,0,0
+23,1754831340000,2025-08-10,2025-08-10 13:09:00,Facebook,Video,Industry News - Video,https://facebook.com/seminal/post/23,3592,7142,304,239,44,26,83,6,1192,0.33414567460057665
+24,1754911200000,2025-08-11,2025-08-11 11:20:00,Facebook,Event,Art Market Trends - Event,https://facebook.com/seminal/post/24,5292,10144,517,379,56,27,198,16,0,0
+25,1754878440000,2025-08-11,2025-08-11 02:14:00,X,Thread,Community Highlight - Thread,https://x.com/seminal/post/25,3560,5491,372,234,44,51,126,10,0,0
+26,1755016740000,2025-08-12,2025-08-12 16:39:00,X,Single Post,Industry News - Single Post,https://x.com/seminal/post/26,3829,6131,436,333,27,42,146,6,0,0
+27,1755028020000,2025-08-12,2025-08-12 19:47:00,Instagram,Reel,Behind the Scenes - Reel,https://instagram.com/seminal/post/27,11995,23575,1667,1251,176,244,448,42,7649,0.720816248823606
+28,1755026100000,2025-08-12,2025-08-12 19:15:00,X,Quote,Artist Spotlight - Quote,https://x.com/seminal/post/28,2291,3283,209,153,12,29,64,3,0,0
+29,1755011280000,2025-08-12,2025-08-12 15:08:00,Facebook,Video,Industry News - Video,https://facebook.com/seminal/post/29,4355,8292,322,218,36,40,118,10,7098,0.34485643333049404
+30,1755080880000,2025-08-13,2025-08-13 10:28:00,Instagram,Single Image,Artist Profile - Single Image,https://instagram.com/seminal/post/30,11439,22204,1761,1313,121,219,562,25,0,0
+31,1755091920000,2025-08-13,2025-08-13 13:32:00,Facebook,Link,Collection Showcase - Link,https://facebook.com/seminal/post/31,5671,8188,468,305,38,60,149,9,0,0
+32,1755094680000,2025-08-13,2025-08-13 14:18:00,LinkedIn,Link,Art Market Trends - Link,https://linkedin.com/seminal/post/32,6060,11078,587,359,83,82,209,11,0,0
+33,1755153960000,2025-08-14,2025-08-14 06:46:00,Instagram,Carousel,Art Market Trends - Carousel,https://instagram.com/seminal/post/33,10323,13430,1731,1096,218,174,592,57,0,0
+34,1755173940000,2025-08-14,2025-08-14 12:19:00,LinkedIn,Image,Artist Spotlight - Image,https://linkedin.com/seminal/post/34,7887,12864,923,721,109,76,259,16,0,0
+35,1755175500000,2025-08-14,2025-08-14 12:45:00,Instagram,Single Image,Artist Spotlight - Single Image,https://instagram.com/seminal/post/35,10901,17120,1454,1155,184,198,421,17,0,0
+36,1755245340000,2025-08-15,2025-08-15 08:09:00,Facebook,Video,Collection Showcase - Video,https://facebook.com/seminal/post/36,3325,6280,316,219,45,32,89,3,2797,0.30675688326739764
+37,1755250680000,2025-08-15,2025-08-15 09:38:00,LinkedIn,Editorial,Interview Series - Editorial,https://linkedin.com/seminal/post/37,7762,14415,634,396,57,52,249,14,0,0
+38,1755255300000,2025-08-15,2025-08-15 10:55:00,Instagram,Story,Exhibition Preview - Story,https://instagram.com/seminal/post/38,6738,11246,987,686,135,58,276,22,0,0
+39,1755356220000,2025-08-16,2025-08-16 14:57:00,X,Thread,Art Tips - Thread,https://x.com/seminal/post/39,2197,3636,236,175,22,14,91,8,0,0
+40,1755448800000,2025-08-17,2025-08-17 16:40:00,X,Quote,Artist Profile - Quote,https://x.com/seminal/post/40,3244,5997,371,226,19,23,101,3,0,0
+41,1755436980000,2025-08-17,2025-08-17 13:23:00,LinkedIn,Image,Community Highlight - Image,https://linkedin.com/seminal/post/41,8424,11404,810,617,111,93,207,8,0,0
+42,1755515280000,2025-08-18,2025-08-18 11:08:00,LinkedIn,Editorial,Event Announcement - Editorial,https://linkedin.com/seminal/post/42,4866,6372,549,368,43,72,163,15,0,0
+43,1755532800000,2025-08-18,2025-08-18 16:00:00,X,Poll,Artist Spotlight - Poll,https://x.com/seminal/post/43,4972,7595,583,396,56,35,204,8,0,0
+44,1755581940000,2025-08-19,2025-08-19 05:39:00,Facebook,Link,Industry News - Link,https://facebook.com/seminal/post/44,4910,6560,470,361,42,23,123,4,0,0
+45,1755604980000,2025-08-19,2025-08-19 12:03:00,Facebook,Link,Event Announcement - Link,https://facebook.com/seminal/post/45,6540,9772,497,366,47,49,145,5,0,0
+46,1755688200000,2025-08-20,2025-08-20 11:10:00,LinkedIn,Article,Artist Profile - Article,https://linkedin.com/seminal/post/46,6135,9224,694,430,76,47,210,16,0,0
+47,1755693900000,2025-08-20,2025-08-20 12:45:00,Instagram,Story,Art Tips - Story,https://instagram.com/seminal/post/47,7517,10846,1285,927,101,135,363,22,0,0
+48,1755805020000,2025-08-21,2025-08-21 19:37:00,X,Single Post,Industry News - Single Post,https://x.com/seminal/post/48,2443,3948,211,156,13,11,78,7,0,0
+49,1755791700000,2025-08-21,2025-08-21 15:55:00,Instagram,Story,Industry News - Story,https://instagram.com/seminal/post/49,10333,15186,1561,1018,211,105,586,29,0,0
+50,1755772560000,2025-08-21,2025-08-21 10:36:00,LinkedIn,Link,Collection Showcase - Link,https://linkedin.com/seminal/post/50,5847,9312,580,375,70,56,210,8,0,0
+51,1755876780000,2025-08-22,2025-08-22 15:33:00,X,Thread,Collection Showcase - Thread,https://x.com/seminal/post/51,3961,6518,372,293,31,30,128,4,0,0
+52,1755863820000,2025-08-22,2025-08-22 11:57:00,Instagram,Carousel,Community Highlight - Carousel,https://instagram.com/seminal/post/52,11784,15509,1567,949,178,219,393,23,0,0
+53,1755877800000,2025-08-22,2025-08-22 15:50:00,X,Poll,Event Announcement - Poll,https://x.com/seminal/post/53,4406,6209,386,302,29,39,110,3,0,0
+54,1755961380000,2025-08-23,2025-08-23 15:03:00,X,Single Post,Behind the Scenes - Single Post,https://x.com/seminal/post/54,3244,5673,387,232,54,27,128,3,0,0
+55,1755950640000,2025-08-23,2025-08-23 12:04:00,Instagram,Story,Artist Profile - Story,https://instagram.com/seminal/post/55,11669,15892,2084,1273,167,127,549,28,0,0
+56,1756033620000,2025-08-24,2025-08-24 11:07:00,Facebook,Photo,Exhibition Preview - Photo,https://facebook.com/seminal/post/56,6132,11938,456,280,37,36,165,12,0,0
+57,1756019760000,2025-08-24,2025-08-24 07:16:00,X,Thread,Gallery Opening - Thread,https://x.com/seminal/post/57,5432,9491,525,339,67,65,141,10,0,0
+58,1756124340000,2025-08-25,2025-08-25 12:19:00,X,Thread,Art Market Trends - Thread,https://x.com/seminal/post/58,2345,4333,239,158,29,13,68,5,0,0
+59,1756135500000,2025-08-25,2025-08-25 15:25:00,Instagram,Story,Interview Series - Story,https://instagram.com/seminal/post/59,12564,23134,2000,1374,172,127,797,49,0,0
+60,1756134480000,2025-08-25,2025-08-25 15:08:00,Facebook,Event,Interview Series - Event,https://facebook.com/seminal/post/60,4394,6847,366,231,26,54,124,4,0,0
+61,1756114200000,2025-08-25,2025-08-25 09:30:00,LinkedIn,Link,Community Highlight - Link,https://linkedin.com/seminal/post/61,8584,14897,965,593,115,112,355,11,0,0
+62,1756239180000,2025-08-26,2025-08-26 20:13:00,LinkedIn,Article,Behind the Scenes - Article,https://linkedin.com/seminal/post/62,6952,12965,826,612,64,73,289,18,0,0
+63,1756207200000,2025-08-26,2025-08-26 11:20:00,LinkedIn,Article,Gallery Opening - Article,https://linkedin.com/seminal/post/63,8331,16051,724,538,92,89,246,19,0,0
+64,1756198140000,2025-08-26,2025-08-26 08:49:00,X,Quote,Artist Spotlight - Quote,https://x.com/seminal/post/64,4394,8610,358,251,48,25,111,7,0,0
+65,1756282560000,2025-08-27,2025-08-27 08:16:00,Facebook,Photo,Community Highlight - Photo,https://facebook.com/seminal/post/65,6287,9701,556,409,29,68,197,17,0,0
+66,1756290480000,2025-08-27,2025-08-27 10:28:00,LinkedIn,Image,Artist Spotlight - Image,https://linkedin.com/seminal/post/66,4750,7910,408,324,45,36,161,10,0,0
+67,1756312380000,2025-08-27,2025-08-27 16:33:00,Facebook,Photo,Community Highlight - Photo,https://facebook.com/seminal/post/67,4840,8335,357,280,21,29,122,8,0,0
+68,1756302000000,2025-08-27,2025-08-27 13:40:00,LinkedIn,Editorial,Collection Showcase - Editorial,https://linkedin.com/seminal/post/68,6861,11094,651,453,83,40,257,13,0,0
+69,1756395720000,2025-08-28,2025-08-28 15:42:00,Facebook,Event,Interview Series - Event,https://facebook.com/seminal/post/69,4445,6741,436,273,49,57,120,10,0,0
+70,1756370580000,2025-08-28,2025-08-28 08:43:00,Instagram,Carousel,Art Tips - Carousel,https://instagram.com/seminal/post/70,7110,10143,940,735,65,69,312,22,0,0
+71,1756349820000,2025-08-28,2025-08-28 02:57:00,Facebook,Photo,Artist Spotlight - Photo,https://facebook.com/seminal/post/71,3933,5337,361,272,27,24,96,4,0,0
+72,1756388580000,2025-08-28,2025-08-28 13:43:00,Instagram,Carousel,Event Announcement - Carousel,https://instagram.com/seminal/post/72,11020,19335,1666,1091,92,138,493,29,0,0
+73,1756462440000,2025-08-29,2025-08-29 10:14:00,Facebook,Event,Community Highlight - Event,https://facebook.com/seminal/post/73,4297,6810,353,229,44,34,135,5,0,0
+74,1756459740000,2025-08-29,2025-08-29 09:29:00,X,Thread,Artist Spotlight - Thread,https://x.com/seminal/post/74,5661,10139,472,331,43,45,153,12,0,0
+75,1756480800000,2025-08-29,2025-08-29 15:20:00,LinkedIn,Link,Gallery Opening - Link,https://linkedin.com/seminal/post/75,7066,9487,814,559,79,72,259,25,0,0
+76,1756552860000,2025-08-30,2025-08-30 11:21:00,LinkedIn,Editorial,Community Highlight - Editorial,https://linkedin.com/seminal/post/76,8790,12232,1042,748,131,80,329,15,0,0
+77,1756660680000,2025-08-31,2025-08-31 17:18:00,X,Single Post,Artist Spotlight - Single Post,https://x.com/seminal/post/77,3501,5632,414,294,50,38,122,4,0,0
+78,1756667940000,2025-08-31,2025-08-31 19:19:00,Facebook,Link,Collection Showcase - Link,https://facebook.com/seminal/post/78,3758,5041,276,213,36,28,105,3,0,0
+79,1756709160000,2025-09-01,2025-09-01 06:46:00,Facebook,Video,Art Market Trends - Video,https://facebook.com/seminal/post/79,5951,9714,567,371,32,50,226,21,5854,0.4935462631313136
+80,1756738800000,2025-09-01,2025-09-01 15:00:00,X,Quote,Event Announcement - Quote,https://x.com/seminal/post/80,4736,8082,399,257,23,22,153,12,0,0
+81,1756825020000,2025-09-02,2025-09-02 14:57:00,Instagram,Single Image,Artist Spotlight - Single Image,https://instagram.com/seminal/post/81,8370,11141,1431,1066,181,144,436,13,0,0
+82,1756819440000,2025-09-02,2025-09-02 13:24:00,LinkedIn,Article,Artist Profile - Article,https://linkedin.com/seminal/post/82,4698,9329,556,441,49,54,217,10,0,0
+83,1756819980000,2025-09-02,2025-09-02 13:33:00,LinkedIn,Image,Exhibition Preview - Image,https://linkedin.com/seminal/post/83,7934,13199,890,550,130,107,265,16,0,0
+84,1756828200000,2025-09-02,2025-09-02 15:50:00,LinkedIn,Article,Art Market Trends - Article,https://linkedin.com/seminal/post/84,5738,7489,504,310,66,40,198,7,0,0
+85,1756923420000,2025-09-03,2025-09-03 18:17:00,Facebook,Event,Behind the Scenes - Event,https://facebook.com/seminal/post/85,4682,7639,397,259,45,50,115,4,0,0
+86,1756891500000,2025-09-03,2025-09-03 09:25:00,Facebook,Event,Event Announcement - Event,https://facebook.com/seminal/post/86,4219,5709,335,217,49,28,93,8,0,0
+87,1756904580000,2025-09-03,2025-09-03 13:03:00,Instagram,Single Image,Art Market Trends - Single Image,https://instagram.com/seminal/post/87,8251,14533,1395,914,161,84,557,19,0,0
+88,1756919100000,2025-09-03,2025-09-03 17:05:00,Instagram,Carousel,Art Market Trends - Carousel,https://instagram.com/seminal/post/88,13063,19637,1646,1095,83,144,464,45,0,0
+89,1756981680000,2025-09-04,2025-09-04 10:28:00,X,Thread,Community Highlight - Thread,https://x.com/seminal/post/89,2396,4763,241,192,17,13,87,7,0,0
+90,1757026440000,2025-09-04,2025-09-04 22:54:00,LinkedIn,Image,Collection Showcase - Image,https://linkedin.com/seminal/post/90,8610,16284,787,546,95,90,261,15,0,0
+91,1757070300000,2025-09-05,2025-09-05 11:05:00,LinkedIn,Link,Artist Profile - Link,https://linkedin.com/seminal/post/91,6327,8499,606,448,34,51,239,12,0,0
+92,1757073300000,2025-09-05,2025-09-05 11:55:00,X,Thread,Art Market Trends - Thread,https://x.com/seminal/post/92,4085,6830,395,262,52,33,157,7,0,0
+93,1757085360000,2025-09-05,2025-09-05 15:16:00,X,Poll,Behind the Scenes - Poll,https://x.com/seminal/post/93,4620,8069,510,344,26,36,201,17,0,0
+94,1757160240000,2025-09-06,2025-09-06 12:04:00,LinkedIn,Editorial,Gallery Opening - Editorial,https://linkedin.com/seminal/post/94,6133,8140,622,483,89,51,217,19,0,0
+95,1757250660000,2025-09-07,2025-09-07 13:11:00,X,Poll,Exhibition Preview - Poll,https://x.com/seminal/post/95,3789,6482,394,294,53,37,141,13,0,0
+96,1757252580000,2025-09-07,2025-09-07 13:43:00,X,Quote,Industry News - Quote,https://x.com/seminal/post/96,4544,8812,509,361,34,36,176,17,0,0
+97,1757338980000,2025-09-08,2025-09-08 13:43:00,X,Thread,Event Announcement - Thread,https://x.com/seminal/post/97,4426,6311,508,332,66,51,174,9,0,0
+98,1757332980000,2025-09-08,2025-09-08 12:03:00,X,Quote,Interview Series - Quote,https://x.com/seminal/post/98,4826,8361,400,267,35,40,105,3,0,0
+99,1757330820000,2025-09-08,2025-09-08 11:27:00,X,Thread,Exhibition Preview - Thread,https://x.com/seminal/post/99,5100,8015,552,338,43,38,172,16,0,0
+100,1757420400000,2025-09-09,2025-09-09 12:20:00,LinkedIn,Image,Art Market Trends - Image,https://linkedin.com/seminal/post/100,9442,18144,887,563,115,83,270,20,0,0
+101,1757419740000,2025-09-09,2025-09-09 12:09:00,Facebook,Link,Art Tips - Link,https://facebook.com/seminal/post/101,3765,5925,250,160,34,34,72,3,0,0
+102,1757428860000,2025-09-09,2025-09-09 14:41:00,Facebook,Video,Behind the Scenes - Video,https://facebook.com/seminal/post/102,4476,7382,308,210,26,28,98,6,6921,0.323869773333516
+103,1757515200000,2025-09-10,2025-09-10 14:40:00,Facebook,Event,Interview Series - Event,https://facebook.com/seminal/post/103,7126,11699,674,419,71,76,203,11,0,0
+104,1757514660000,2025-09-10,2025-09-10 14:31:00,LinkedIn,Article,Gallery Opening - Article,https://linkedin.com/seminal/post/104,7075,12835,804,521,112,83,305,15,0,0
+105,1757597460000,2025-09-11,2025-09-11 13:31:00,X,Poll,Artist Profile - Poll,https://x.com/seminal/post/105,5577,10538,539,393,31,35,148,10,0,0
+106,1757617680000,2025-09-11,2025-09-11 19:08:00,X,Single Post,Art Tips - Single Post,https://x.com/seminal/post/106,5493,7697,649,421,51,63,229,8,0,0
+107,1757594280000,2025-09-11,2025-09-11 12:38:00,Instagram,Reel,Interview Series - Reel,https://instagram.com/seminal/post/107,11437,21461,1484,1044,215,102,410,15,4355,0.47240165704041537
+108,1757660760000,2025-09-12,2025-09-12 07:06:00,X,Poll,Artist Profile - Poll,https://x.com/seminal/post/108,5082,6792,514,383,66,63,130,11,0,0
+109,1757692740000,2025-09-12,2025-09-12 15:59:00,Instagram,Single Image,Event Announcement - Single Image,https://instagram.com/seminal/post/109,12850,23666,1704,1331,245,230,630,45,0,0
+110,1757760360000,2025-09-13,2025-09-13 10:46:00,Instagram,Single Image,Artist Spotlight - Single Image,https://instagram.com/seminal/post/110,10741,20075,1422,1100,80,134,471,46,0,0
+111,1757798580000,2025-09-13,2025-09-13 21:23:00,X,Quote,Gallery Opening - Quote,https://x.com/seminal/post/111,2733,5259,324,197,29,29,87,3,0,0
+112,1757845140000,2025-09-14,2025-09-14 10:19:00,Facebook,Link,Behind the Scenes - Link,https://facebook.com/seminal/post/112,5106,7069,425,288,59,29,111,4,0,0
+113,1757959620000,2025-09-15,2025-09-15 18:07:00,LinkedIn,Editorial,Artist Spotlight - Editorial,https://linkedin.com/seminal/post/113,6880,10691,585,438,44,43,155,10,0,0
+114,1757954400000,2025-09-15,2025-09-15 16:40:00,LinkedIn,Article,Collection Showcase - Article,https://linkedin.com/seminal/post/114,5606,10206,504,325,57,35,179,15,0,0
+115,1757918520000,2025-09-15,2025-09-15 06:42:00,LinkedIn,Article,Art Tips - Article,https://linkedin.com/seminal/post/115,8007,13134,647,509,34,62,186,5,0,0
+116,1758007200000,2025-09-16,2025-09-16 07:20:00,LinkedIn,Image,Interview Series - Image,https://linkedin.com/seminal/post/116,8227,15750,760,581,104,93,266,22,0,0
+117,1758036960000,2025-09-16,2025-09-16 15:36:00,Instagram,Carousel,Artist Spotlight - Carousel,https://instagram.com/seminal/post/117,9960,15664,1791,1405,192,238,598,56,0,0
+118,1758030300000,2025-09-16,2025-09-16 13:45:00,Instagram,Single Image,Industry News - Single Image,https://instagram.com/seminal/post/118,10264,14874,1785,1119,118,247,639,47,0,0
+119,1758052860000,2025-09-16,2025-09-16 20:01:00,LinkedIn,Editorial,Community Highlight - Editorial,https://linkedin.com/seminal/post/119,9555,17309,1054,674,95,138,359,28,0,0
+120,1758135840000,2025-09-17,2025-09-17 19:04:00,Instagram,Reel,Artist Profile - Reel,https://instagram.com/seminal/post/120,8107,12596,1342,834,180,86,354,14,6156,0.496078936003259
+121,1758116880000,2025-09-17,2025-09-17 13:48:00,LinkedIn,Image,Exhibition Preview - Image,https://linkedin.com/seminal/post/121,9823,15576,976,759,141,77,374,18,0,0
+122,1758108900000,2025-09-17,2025-09-17 11:35:00,X,Single Post,Event Announcement - Single Post,https://x.com/seminal/post/122,3655,7122,309,212,24,31,99,5,0,0
+123,1758238320000,2025-09-18,2025-09-18 23:32:00,Facebook,Photo,Artist Profile - Photo,https://facebook.com/seminal/post/123,4198,7128,254,154,21,28,72,4,0,0
+124,1758183420000,2025-09-18,2025-09-18 08:17:00,X,Poll,Artist Spotlight - Poll,https://x.com/seminal/post/124,3821,5985,305,228,45,18,88,3,0,0
+125,1758217920000,2025-09-18,2025-09-18 17:52:00,Instagram,Single Image,Industry News - Single Image,https://instagram.com/seminal/post/125,7778,14166,1016,719,136,74,393,31,0,0
+126,1758196860000,2025-09-18,2025-09-18 12:01:00,X,Poll,Artist Spotlight - Poll,https://x.com/seminal/post/126,4100,7250,350,278,27,25,112,3,0,0
+127,1758286260000,2025-09-19,2025-09-19 12:51:00,X,Thread,Art Market Trends - Thread,https://x.com/seminal/post/127,3537,5177,312,241,20,26,86,7,0,0
+128,1758284640000,2025-09-19,2025-09-19 12:24:00,Instagram,Single Image,Artist Profile - Single Image,https://instagram.com/seminal/post/128,14926,25384,2368,1587,347,197,795,44,0,0
+129,1758290400000,2025-09-19,2025-09-19 14:00:00,Instagram,Reel,Artist Profile - Reel,https://instagram.com/seminal/post/129,11979,19669,1748,1132,211,117,645,47,3379,0.513605815658538
+130,1758409920000,2025-09-20,2025-09-20 23:12:00,Facebook,Video,Art Market Trends - Video,https://facebook.com/seminal/post/130,4197,7485,276,208,27,41,109,7,4959,0.619508842970151
+131,1758455280000,2025-09-21,2025-09-21 11:48:00,Instagram,Carousel,Gallery Opening - Carousel,https://instagram.com/seminal/post/131,9730,19023,1700,1226,254,253,466,28,0,0
+132,1758477060000,2025-09-21,2025-09-21 17:51:00,Instagram,Carousel,Gallery Opening - Carousel,https://instagram.com/seminal/post/132,8200,15846,1118,695,72,82,439,41,0,0
+133,1758554880000,2025-09-22,2025-09-22 15:28:00,Instagram,Single Image,Artist Spotlight - Single Image,https://instagram.com/seminal/post/133,14336,26583,2418,1758,250,267,923,79,0,0
+134,1758548340000,2025-09-22,2025-09-22 13:39:00,Facebook,Link,Exhibition Preview - Link,https://facebook.com/seminal/post/134,7473,10264,647,478,71,72,223,15,0,0
+135,1758551880000,2025-09-22,2025-09-22 14:38:00,Instagram,Reel,Collection Showcase - Reel,https://instagram.com/seminal/post/135,7754,12938,1279,942,158,75,415,12,2483,0.7300051583961211
+136,1758539640000,2025-09-22,2025-09-22 11:14:00,Facebook,Link,Behind the Scenes - Link,https://facebook.com/seminal/post/136,7176,13488,455,311,24,44,177,10,0,0
+137,1758639720000,2025-09-23,2025-09-23 15:02:00,LinkedIn,Image,Gallery Opening - Image,https://linkedin.com/seminal/post/137,7182,11201,737,463,54,110,231,13,0,0
+138,1758615360000,2025-09-23,2025-09-23 08:16:00,Instagram,Single Image,Exhibition Preview - Single Image,https://instagram.com/seminal/post/138,13612,18892,2190,1471,143,212,575,27,0,0
+139,1758655860000,2025-09-23,2025-09-23 19:31:00,LinkedIn,Article,Gallery Opening - Article,https://linkedin.com/seminal/post/139,6709,9106,575,443,63,40,167,15,0,0
+140,1758625740000,2025-09-23,2025-09-23 11:09:00,LinkedIn,Link,Artist Profile - Link,https://linkedin.com/seminal/post/140,7793,10766,732,532,67,44,268,22,0,0
+141,1758732600000,2025-09-24,2025-09-24 16:50:00,Instagram,Story,Artist Spotlight - Story,https://instagram.com/seminal/post/141,8242,12243,1328,1029,173,80,400,13,0,0
+142,1758723360000,2025-09-24,2025-09-24 14:16:00,Instagram,Single Image,Behind the Scenes - Single Image,https://instagram.com/seminal/post/142,13672,19133,2293,1552,340,141,668,39,0,0
+143,1758737820000,2025-09-24,2025-09-24 18:17:00,Instagram,Carousel,Collection Showcase - Carousel,https://instagram.com/seminal/post/143,9298,14158,1375,843,192,127,544,45,0,0
+144,1758795120000,2025-09-25,2025-09-25 10:12:00,LinkedIn,Image,Interview Series - Image,https://linkedin.com/seminal/post/144,5186,9696,591,434,41,83,159,11,0,0
+145,1758800940000,2025-09-25,2025-09-25 11:49:00,X,Poll,Interview Series - Poll,https://x.com/seminal/post/145,3443,4916,284,182,25,22,71,6,0,0
+146,1758810240000,2025-09-25,2025-09-25 14:24:00,Facebook,Link,Industry News - Link,https://facebook.com/seminal/post/146,4716,7332,387,295,32,55,149,9,0,0
+147,1758802680000,2025-09-25,2025-09-25 12:18:00,Instagram,Single Image,Behind the Scenes - Single Image,https://instagram.com/seminal/post/147,14309,24528,2058,1316,146,145,532,32,0,0
+148,1758917880000,2025-09-26,2025-09-26 20:18:00,LinkedIn,Image,Industry News - Image,https://linkedin.com/seminal/post/148,6247,10742,525,363,45,47,199,8,0,0
+149,1758893820000,2025-09-26,2025-09-26 13:37:00,LinkedIn,Link,Exhibition Preview - Link,https://linkedin.com/seminal/post/149,9308,16583,940,701,99,63,244,10,0,0
+150,1758907620000,2025-09-26,2025-09-26 17:27:00,Instagram,Single Image,Art Tips - Single Image,https://instagram.com/seminal/post/150,14104,19137,1792,1131,133,106,540,28,0,0
+151,1758899160000,2025-09-26,2025-09-26 15:06:00,Instagram,Single Image,Behind the Scenes - Single Image,https://instagram.com/seminal/post/151,12386,19217,1652,1002,105,183,428,20,0,0
+152,1758971040000,2025-09-27,2025-09-27 11:04:00,Instagram,Reel,Artist Spotlight - Reel,https://instagram.com/seminal/post/152,9419,16372,1445,930,120,129,564,25,2144,0.44901119265087047
+153,1759063860000,2025-09-28,2025-09-28 12:51:00,Facebook,Video,Collection Showcase - Video,https://facebook.com/seminal/post/153,4712,8955,423,313,31,48,146,14,6330,0.6815560167629318
+154,1759075620000,2025-09-28,2025-09-28 16:07:00,Instagram,Reel,Community Highlight - Reel,https://instagram.com/seminal/post/154,11496,20090,1898,1205,235,159,722,27,4134,0.604581462885298
+155,1759166580000,2025-09-29,2025-09-29 17:23:00,LinkedIn,Article,Interview Series - Article,https://linkedin.com/seminal/post/155,6266,9884,627,417,64,90,239,15,0,0
+156,1759164240000,2025-09-29,2025-09-29 16:44:00,X,Poll,Behind the Scenes - Poll,https://x.com/seminal/post/156,4770,7548,436,326,22,54,146,9,0,0
+157,1759233720000,2025-09-30,2025-09-30 12:02:00,X,Single Post,Event Announcement - Single Post,https://x.com/seminal/post/157,3836,5452,359,222,18,52,139,4,0,0
+158,1759226520000,2025-09-30,2025-09-30 10:02:00,LinkedIn,Image,Exhibition Preview - Image,https://linkedin.com/seminal/post/158,8216,14889,939,650,128,130,269,21,0,0
+159,1759215240000,2025-09-30,2025-09-30 06:54:00,Instagram,Carousel,Community Highlight - Carousel,https://instagram.com/seminal/post/159,8456,14633,1461,1121,197,91,568,41,0,0
+160,1759310580000,2025-10-01,2025-10-01 09:23:00,Instagram,Single Image,Artist Profile - Single Image,https://instagram.com/seminal/post/160,15024,28132,2092,1622,105,299,574,22,0,0
+161,1759319100000,2025-10-01,2025-10-01 11:45:00,Facebook,Link,Art Market Trends - Link,https://facebook.com/seminal/post/161,4935,8454,488,326,52,44,154,7,0,0
+162,1759397040000,2025-10-02,2025-10-02 09:24:00,Instagram,Single Image,Event Announcement - Single Image,https://instagram.com/seminal/post/162,12762,19767,2019,1346,189,259,666,40,0,0
+163,1759423620000,2025-10-02,2025-10-02 16:47:00,Facebook,Photo,Artist Spotlight - Photo,https://facebook.com/seminal/post/163,5368,8598,457,346,50,42,151,6,0,0
+164,1759491540000,2025-10-03,2025-10-03 11:39:00,X,Single Post,Behind the Scenes - Single Post,https://x.com/seminal/post/164,3124,4397,372,277,31,35,99,9,0,0
+165,1759487040000,2025-10-03,2025-10-03 10:24:00,LinkedIn,Editorial,Gallery Opening - Editorial,https://linkedin.com/seminal/post/165,5845,10192,607,433,77,49,180,11,0,0
+166,1759591500000,2025-10-04,2025-10-04 15:25:00,Instagram,Story,Art Market Trends - Story,https://instagram.com/seminal/post/166,13206,25343,1772,1210,98,123,446,20,0,0
+167,1759595760000,2025-10-04,2025-10-04 16:36:00,X,Single Post,Art Tips - Single Post,https://x.com/seminal/post/167,6021,11492,500,391,30,46,135,6,0,0
+168,1759684740000,2025-10-05,2025-10-05 17:19:00,X,Poll,Industry News - Poll,https://x.com/seminal/post/168,3507,4718,280,204,16,18,107,7,0,0
+169,1759675860000,2025-10-05,2025-10-05 14:51:00,Facebook,Photo,Interview Series - Photo,https://facebook.com/seminal/post/169,4046,6251,302,191,19,40,113,10,0,0
+170,1759761480000,2025-10-06,2025-10-06 14:38:00,Facebook,Link,Artist Profile - Link,https://facebook.com/seminal/post/170,5476,9419,408,312,59,29,107,6,0,0
+171,1759762980000,2025-10-06,2025-10-06 15:03:00,Facebook,Video,Interview Series - Video,https://facebook.com/seminal/post/171,4396,7887,334,258,30,41,118,10,2348,0.7056202634549169
+172,1759766340000,2025-10-06,2025-10-06 15:59:00,Facebook,Video,Exhibition Preview - Video,https://facebook.com/seminal/post/172,7318,14192,452,283,58,24,148,8,4152,0.5892653280649022
+173,1759755120000,2025-10-06,2025-10-06 12:52:00,Instagram,Carousel,Community Highlight - Carousel,https://instagram.com/seminal/post/173,10824,16621,1661,1198,122,200,542,51,0,0
+174,1759836360000,2025-10-07,2025-10-07 11:26:00,Facebook,Video,Interview Series - Video,https://facebook.com/seminal/post/174,7007,10236,687,527,101,66,193,13,7511,0.3680914997373957
+175,1759831260000,2025-10-07,2025-10-07 10:01:00,Facebook,Event,Event Announcement - Event,https://facebook.com/seminal/post/175,5958,10159,358,280,46,53,142,11,0,0
+176,1759957440000,2025-10-08,2025-10-08 21:04:00,Instagram,Story,Industry News - Story,https://instagram.com/seminal/post/176,11448,18932,1938,1476,284,161,774,48,0,0
+177,1759926840000,2025-10-08,2025-10-08 12:34:00,Facebook,Event,Collection Showcase - Event,https://facebook.com/seminal/post/177,7012,10201,463,306,29,34,135,10,0,0
+178,1760024340000,2025-10-09,2025-10-09 15:39:00,LinkedIn,Article,Art Market Trends - Article,https://linkedin.com/seminal/post/178,10449,17097,986,635,81,53,369,22,0,0
+179,1759983900000,2025-10-09,2025-10-09 04:25:00,Facebook,Photo,Art Tips - Photo,https://facebook.com/seminal/post/179,6060,11715,577,346,47,37,158,10,0,0
+180,1760008380000,2025-10-09,2025-10-09 11:13:00,Instagram,Reel,Collection Showcase - Reel,https://instagram.com/seminal/post/180,8523,15082,1112,673,59,58,376,20,1048,0.3670522280885992
+181,1760113320000,2025-10-10,2025-10-10 16:22:00,Facebook,Video,Art Tips - Video,https://facebook.com/seminal/post/181,6373,10184,583,444,75,80,226,22,2547,0.4088776793223149
+182,1760097900000,2025-10-10,2025-10-10 12:05:00,X,Single Post,Industry News - Single Post,https://x.com/seminal/post/182,5767,8530,597,423,55,61,238,17,0,0
+183,1760088540000,2025-10-10,2025-10-10 09:29:00,Instagram,Story,Behind the Scenes - Story,https://instagram.com/seminal/post/183,10322,16618,1542,1184,172,199,486,37,0,0
+184,1760107680000,2025-10-10,2025-10-10 14:48:00,LinkedIn,Link,Artist Spotlight - Link,https://linkedin.com/seminal/post/184,10476,16521,1161,791,100,112,412,35,0,0
+185,1760200500000,2025-10-11,2025-10-11 16:35:00,LinkedIn,Link,Community Highlight - Link,https://linkedin.com/seminal/post/185,9410,14118,783,607,61,40,242,24,0,0
+186,1760181060000,2025-10-11,2025-10-11 11:11:00,Facebook,Link,Collection Showcase - Link,https://facebook.com/seminal/post/186,5989,10121,486,353,59,42,152,12,0,0
+187,1760275740000,2025-10-12,2025-10-12 13:29:00,Instagram,Reel,Artist Spotlight - Reel,https://instagram.com/seminal/post/187,13741,24285,2425,1590,314,319,858,67,5226,0.534227985605475
+188,1760342580000,2025-10-13,2025-10-13 08:03:00,X,Poll,Gallery Opening - Poll,https://x.com/seminal/post/188,4351,6559,433,278,47,45,109,8,0,0
+189,1760360460000,2025-10-13,2025-10-13 13:01:00,Facebook,Photo,Artist Spotlight - Photo,https://facebook.com/seminal/post/189,8084,10722,707,550,84,69,194,9,0,0
+190,1760369460000,2025-10-13,2025-10-13 15:31:00,LinkedIn,Link,Gallery Opening - Link,https://linkedin.com/seminal/post/190,9062,16253,809,636,63,41,291,13,0,0
+191,1760459040000,2025-10-14,2025-10-14 16:24:00,Instagram,Carousel,Art Market Trends - Carousel,https://instagram.com/seminal/post/191,14395,23927,2547,1910,139,300,929,70,0,0
+192,1760435220000,2025-10-14,2025-10-14 09:47:00,Facebook,Photo,Community Highlight - Photo,https://facebook.com/seminal/post/192,7673,11292,634,411,94,87,197,12,0,0
+193,1760548620000,2025-10-15,2025-10-15 17:17:00,Facebook,Video,Interview Series - Video,https://facebook.com/seminal/post/193,5608,8039,345,268,49,17,99,7,7934,0.6793856335555437
+194,1760551560000,2025-10-15,2025-10-15 18:06:00,X,Single Post,Art Market Trends - Single Post,https://x.com/seminal/post/194,5208,7647,441,287,45,22,123,10,0,0
+195,1760609400000,2025-10-16,2025-10-16 10:10:00,X,Thread,Art Tips - Thread,https://x.com/seminal/post/195,3725,5725,312,224,32,19,83,7,0,0
+196,1760608140000,2025-10-16,2025-10-16 09:49:00,X,Thread,Industry News - Thread,https://x.com/seminal/post/196,4192,7859,412,299,32,59,125,4,0,0
+197,1760621160000,2025-10-16,2025-10-16 13:26:00,X,Thread,Behind the Scenes - Thread,https://x.com/seminal/post/197,6248,10313,689,496,53,68,217,8,0,0
+198,1760710320000,2025-10-17,2025-10-17 14:12:00,X,Single Post,Artist Spotlight - Single Post,https://x.com/seminal/post/198,2876,5605,230,146,32,14,88,6,0,0
+199,1760696220000,2025-10-17,2025-10-17 10:17:00,Facebook,Link,Event Announcement - Link,https://facebook.com/seminal/post/199,4895,8893,409,278,43,26,102,5,0,0
+200,1760708760000,2025-10-17,2025-10-17 13:46:00,LinkedIn,Image,Artist Spotlight - Image,https://linkedin.com/seminal/post/200,10609,13992,1064,773,130,158,375,28,0,0
+201,1760800020000,2025-10-18,2025-10-18 15:07:00,Facebook,Event,Artist Spotlight - Event,https://facebook.com/seminal/post/201,6059,11041,443,333,58,40,121,4,0,0
+202,1760874060000,2025-10-19,2025-10-19 11:41:00,X,Single Post,Industry News - Single Post,https://x.com/seminal/post/202,3553,5975,351,232,18,45,104,10,0,0
+203,1760959920000,2025-10-20,2025-10-20 11:32:00,Facebook,Video,Behind the Scenes - Video,https://facebook.com/seminal/post/203,5663,8262,515,397,37,67,131,11,1232,0.6553671724734111
+204,1760955300000,2025-10-20,2025-10-20 10:15:00,Instagram,Single Image,Industry News - Single Image,https://instagram.com/seminal/post/204,13802,26517,1657,1121,115,112,556,18,0,0
+205,1760996220000,2025-10-20,2025-10-20 21:37:00,Instagram,Story,Interview Series - Story,https://instagram.com/seminal/post/205,12448,24810,1698,1279,133,129,493,24,0,0
+206,1761062760000,2025-10-21,2025-10-21 16:06:00,Instagram,Story,Exhibition Preview - Story,https://instagram.com/seminal/post/206,13916,23780,2333,1792,300,310,613,25,0,0
+207,1761060060000,2025-10-21,2025-10-21 15:21:00,LinkedIn,Article,Community Highlight - Article,https://linkedin.com/seminal/post/207,6198,11686,579,351,68,53,197,10,0,0
+208,1761116820000,2025-10-22,2025-10-22 07:07:00,Facebook,Video,Artist Profile - Video,https://facebook.com/seminal/post/208,4493,6491,411,249,32,32,145,5,4258,0.5386854743154937
+209,1761146520000,2025-10-22,2025-10-22 15:22:00,LinkedIn,Image,Exhibition Preview - Image,https://linkedin.com/seminal/post/209,8708,14899,883,594,91,95,342,24,0,0
+210,1761238860000,2025-10-23,2025-10-23 17:01:00,LinkedIn,Image,Gallery Opening - Image,https://linkedin.com/seminal/post/210,8850,16295,1029,665,115,133,368,29,0,0
+211,1761260040000,2025-10-23,2025-10-23 22:54:00,Facebook,Video,Exhibition Preview - Video,https://facebook.com/seminal/post/211,6874,13616,476,289,25,63,120,8,6863,0.7450846622966067
+212,1761229380000,2025-10-23,2025-10-23 14:23:00,X,Single Post,Industry News - Single Post,https://x.com/seminal/post/212,5197,7694,475,303,37,57,162,14,0,0
+213,1761300360000,2025-10-24,2025-10-24 10:06:00,Instagram,Carousel,Art Market Trends - Carousel,https://instagram.com/seminal/post/213,12354,24572,1568,1000,228,101,594,51,0,0
+214,1761320520000,2025-10-24,2025-10-24 15:42:00,LinkedIn,Image,Collection Showcase - Image,https://linkedin.com/seminal/post/214,10924,19038,1227,788,118,63,456,33,0,0
+215,1761314940000,2025-10-24,2025-10-24 14:09:00,LinkedIn,Article,Artist Profile - Article,https://linkedin.com/seminal/post/215,10745,14524,990,631,75,110,388,23,0,0
+216,1761299880000,2025-10-24,2025-10-24 09:58:00,X,Single Post,Event Announcement - Single Post,https://x.com/seminal/post/216,5201,9050,486,371,48,71,149,6,0,0
+217,1761391080000,2025-10-25,2025-10-25 11:18:00,X,Poll,Industry News - Poll,https://x.com/seminal/post/217,5871,11412,626,416,69,42,165,7,0,0
+218,1761508320000,2025-10-26,2025-10-26 19:52:00,X,Thread,Collection Showcase - Thread,https://x.com/seminal/post/218,4601,8826,472,304,67,33,172,13,0,0
+219,1761481980000,2025-10-26,2025-10-26 12:33:00,X,Quote,Artist Profile - Quote,https://x.com/seminal/post/219,2920,4689,280,223,28,14,88,6,0,0
+220,1761579480000,2025-10-27,2025-10-27 15:38:00,Facebook,Video,Gallery Opening - Video,https://facebook.com/seminal/post/220,5204,7715,438,271,64,29,164,14,5801,0.6110696031274904
+221,1761574980000,2025-10-27,2025-10-27 14:23:00,LinkedIn,Article,Art Market Trends - Article,https://linkedin.com/seminal/post/221,7586,12068,817,637,49,73,255,24,0,0
+222,1761576240000,2025-10-27,2025-10-27 14:44:00,Facebook,Video,Community Highlight - Video,https://facebook.com/seminal/post/222,7229,14176,722,493,83,102,216,18,6037,0.6803182753428302
+223,1761643560000,2025-10-28,2025-10-28 09:26:00,LinkedIn,Editorial,Gallery Opening - Editorial,https://linkedin.com/seminal/post/223,10368,16018,1043,706,130,152,384,37,0,0
+224,1761658800000,2025-10-28,2025-10-28 13:40:00,Instagram,Single Image,Event Announcement - Single Image,https://instagram.com/seminal/post/224,12448,21190,1628,1138,89,105,613,48,0,0
+225,1761659220000,2025-10-28,2025-10-28 13:47:00,Instagram,Carousel,Exhibition Preview - Carousel,https://instagram.com/seminal/post/225,16284,23031,2033,1445,188,188,810,67,0,0
+226,1761647100000,2025-10-28,2025-10-28 10:25:00,Instagram,Single Image,Art Tips - Single Image,https://instagram.com/seminal/post/226,15994,22197,2761,2087,235,195,1052,101,0,0
+227,1761746100000,2025-10-29,2025-10-29 13:55:00,Facebook,Link,Gallery Opening - Link,https://facebook.com/seminal/post/227,7333,12824,498,372,62,61,185,15,0,0
+228,1761728820000,2025-10-29,2025-10-29 09:07:00,LinkedIn,Article,Artist Profile - Article,https://linkedin.com/seminal/post/228,9746,17003,820,588,45,69,302,26,0,0
+229,1761741900000,2025-10-29,2025-10-29 12:45:00,Facebook,Photo,Behind the Scenes - Photo,https://facebook.com/seminal/post/229,6242,10241,510,390,62,55,131,12,0,0
+230,1761848760000,2025-10-30,2025-10-30 18:26:00,LinkedIn,Article,Event Announcement - Article,https://linkedin.com/seminal/post/230,10732,17618,1156,750,61,118,355,13,0,0
+231,1761868680000,2025-10-30,2025-10-30 23:58:00,Facebook,Photo,Art Tips - Photo,https://facebook.com/seminal/post/231,5006,9832,398,285,52,28,117,10,0,0
+232,1761938340000,2025-10-31,2025-10-31 19:19:00,Facebook,Link,Artist Spotlight - Link,https://facebook.com/seminal/post/232,5777,7994,350,274,19,43,107,8,0,0
+233,1761901620000,2025-10-31,2025-10-31 09:07:00,LinkedIn,Article,Collection Showcase - Article,https://linkedin.com/seminal/post/233,10088,14642,1209,945,64,76,311,9,0,0
+234,1761995760000,2025-11-01,2025-11-01 11:16:00,Facebook,Link,Event Announcement - Link,https://facebook.com/seminal/post/234,7431,13248,684,531,75,80,246,14,0,0
+235,1762098900000,2025-11-02,2025-11-02 15:55:00,LinkedIn,Article,Art Tips - Article,https://linkedin.com/seminal/post/235,7556,12996,622,426,57,56,217,19,0,0
+236,1762058460000,2025-11-02,2025-11-02 04:41:00,LinkedIn,Article,Art Tips - Article,https://linkedin.com/seminal/post/236,7735,10650,902,701,112,66,306,14,0,0
+237,1762156860000,2025-11-03,2025-11-03 08:01:00,Facebook,Photo,Collection Showcase - Photo,https://facebook.com/seminal/post/237,4502,8570,427,336,33,30,166,6,0,0
+238,1762171740000,2025-11-03,2025-11-03 12:09:00,Facebook,Photo,Event Announcement - Photo,https://facebook.com/seminal/post/238,5177,7783,490,317,72,48,131,7,0,0
+239,1762175820000,2025-11-03,2025-11-03 13:17:00,X,Thread,Collection Showcase - Thread,https://x.com/seminal/post/239,5397,7459,619,463,50,70,213,18,0,0
+240,1762165980000,2025-11-03,2025-11-03 10:33:00,Facebook,Link,Industry News - Link,https://facebook.com/seminal/post/240,5550,7883,441,274,34,52,159,11,0,0
+241,1762262400000,2025-11-04,2025-11-04 13:20:00,LinkedIn,Article,Artist Spotlight - Article,https://linkedin.com/seminal/post/241,7139,13893,669,465,81,40,193,17,0,0
+242,1762269420000,2025-11-04,2025-11-04 15:17:00,LinkedIn,Article,Behind the Scenes - Article,https://linkedin.com/seminal/post/242,10215,18487,1051,809,146,71,370,25,0,0
+243,1762369620000,2025-11-05,2025-11-05 19:07:00,Facebook,Event,Community Highlight - Event,https://facebook.com/seminal/post/243,4931,9403,304,242,42,22,76,6,0,0
+244,1762310040000,2025-11-05,2025-11-05 02:34:00,X,Thread,Collection Showcase - Thread,https://x.com/seminal/post/244,6415,12783,598,466,30,70,199,17,0,0
+245,1762342320000,2025-11-05,2025-11-05 11:32:00,Instagram,Single Image,Event Announcement - Single Image,https://instagram.com/seminal/post/245,16389,25439,2010,1591,119,264,702,48,0,0
+246,1762437900000,2025-11-06,2025-11-06 14:05:00,X,Thread,Community Highlight - Thread,https://x.com/seminal/post/246,5163,9724,569,372,66,34,152,10,0,0
+247,1762433040000,2025-11-06,2025-11-06 12:44:00,Facebook,Video,Artist Spotlight - Video,https://facebook.com/seminal/post/247,7459,13513,469,307,53,51,164,15,3466,0.4961026374899442
+248,1762463040000,2025-11-06,2025-11-06 21:04:00,X,Quote,Event Announcement - Quote,https://x.com/seminal/post/248,4950,8136,410,258,40,24,144,13,0,0
+249,1762409220000,2025-11-06,2025-11-06 06:07:00,Instagram,Carousel,Gallery Opening - Carousel,https://instagram.com/seminal/post/249,9707,17767,1347,983,138,197,420,40,0,0
+250,1762548480000,2025-11-07,2025-11-07 20:48:00,X,Poll,Collection Showcase - Poll,https://x.com/seminal/post/250,4258,8219,401,278,47,31,138,12,0,0
+251,1762509540000,2025-11-07,2025-11-07 09:59:00,Facebook,Photo,Gallery Opening - Photo,https://facebook.com/seminal/post/251,8309,13534,530,402,36,57,164,6,0,0
+252,1762517520000,2025-11-07,2025-11-07 12:12:00,LinkedIn,Article,Behind the Scenes - Article,https://linkedin.com/seminal/post/252,6491,12643,604,446,30,50,209,11,0,0
+253,1762510080000,2025-11-07,2025-11-07 10:08:00,LinkedIn,Image,Art Tips - Image,https://linkedin.com/seminal/post/253,9136,12216,1068,698,120,90,280,9,0,0
+254,1762646340000,2025-11-08,2025-11-08 23:59:00,Instagram,Reel,Collection Showcase - Reel,https://instagram.com/seminal/post/254,16936,29534,2619,1797,236,381,904,31,4060,0.3409073589019115
+255,1762611900000,2025-11-08,2025-11-08 14:25:00,X,Thread,Artist Profile - Thread,https://x.com/seminal/post/255,4015,5590,432,309,30,63,109,4,0,0
